@@ -4,4 +4,7 @@ sqlalchemy
 pymysql
 python-dotenv
 pydantic
-openai
+ollama
+pypdf
+python-multipart
+numpy
